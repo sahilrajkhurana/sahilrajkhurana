@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050506,50:18181E,100:29143F&height=210&section=header&text=SAHIL%20RAJ&fontSize=60&fontColor=C6C3CE&fontAlignY=43&desc=Electronic%20Systems%20%7C%20IIT%20Madras&descSize=18&descAlignY=67&stroke=8045C2&strokeWidth=0.5&animation=fadeIn" width="100%" />
+<img src="./header.svg" width="100%" alt="Sahil Raj — Electronic Systems | IIT Madras" />type=venom&color=0:050506,50:18181E,100:29143F&height=210&section=header&text=SAHIL%20RAJ&fontSize=60&fontColor=C6C3CE&fontAlignY=43&desc=Electronic%20Systems%20%7C%20IIT%20Madras&descSize=18&descAlignY=67&stroke=8045C2&strokeWidth=0.5&animation=fadeIn" width="100%" />
 
 **Engineering · Research · Innovation**
 

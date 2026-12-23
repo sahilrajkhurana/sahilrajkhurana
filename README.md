@@ -1,11 +1,15 @@
 
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Sahil Raj — Electronic Systems | IIT Madras" 
+<!-- Custom Header -->
 
-**Engineering · Research · Innovation**
+<img src="./header.svg" width="100%" alt="Sahil Raj | Electronic Systems | IIT Madras" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=2500&color=AE8AD7&center=true&vCenter=true&width=650&height=35&lines=Exploring+hardware.+Building+systems.;Design.+Experiment.+Innovate." alt="Introduction" />
+<!-- Animated Introduction -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=2500&color=AE8AD7&center=true&vCenter=true&width=650&height=40&lines=Exploring+hardware.+Building+systems.;Design.+Experiment.+Innovate." alt="Introduction" />
+
+<!-- Social Links -->
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-18181E?style=flat-square&logo=linkedin&logoColor=C6C3CE)](https://www.linkedin.com/in/sahilrajkhurana/)
 [![YouTube](https://img.shields.io/badge/YouTube-18181E?style=flat-square&logo=youtube&logoColor=C6C3CE)](https://www.youtube.com/@sahilrajkhurana)
@@ -59,12 +63,17 @@ Exploration and implementation of image filtering techniques.
 
 ## Research & Interests
 
-- Embedded Systems and Hardware Engineering
-- VLSI and FPGA Technologies
-- Analog and Digital Circuit Design
-- Hardware–Software Integration
-- Applied Research and Experimental Analysis
-- Emerging Technologies and Innovation
+<img src="./claw.svg" width="13" alt="" /> &nbsp; Embedded Systems and Hardware Engineering
+
+<img src="./claw.svg" width="13" alt="" /> &nbsp; VLSI and FPGA Technologies
+
+<img src="./claw.svg" width="13" alt="" /> &nbsp; Analog and Digital Circuit Design
+
+<img src="./claw.svg" width="13" alt="" /> &nbsp; Hardware–Software Integration
+
+<img src="./claw.svg" width="13" alt="" /> &nbsp; Applied Research and Experimental Analysis
+
+<img src="./claw.svg" width="13" alt="" /> &nbsp; Emerging Technologies and Innovation
 
 ## Beyond Engineering
 

@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<!-- Stark Engineering Laboratory Header -->
+<!-- Animated Stark Laboratory Header -->
 
 <img src="./stark-header-animated.svg" width="100%" alt="Sahil Raj | Electronic Systems | IIT Madras" />
 
@@ -18,9 +18,9 @@
 
 </div>
 
-<!-- Section Divider -->
+<!-- Circuit Divider -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D12,50:82D9EB,100:080D12&height=3" width="100%" alt="" />
+<img src="./circuit-divider.svg" width="100%" alt="" />
 
 ## About Me
 
@@ -28,41 +28,76 @@ I'm an Electronic Systems undergraduate at the Indian Institute of Technology Ma
 
 I enjoy exploring how technology works and translating theoretical concepts into practical engineering solutions through design, simulation and experimentation.
 
+<img src="./circuit-divider.svg" width="100%" alt="" />
+
 ## Technical Background
 
-| Domain | Technologies |
-|---|---|
-| Programming & HDL | Python, C, Verilog |
-| Operating Systems | Linux, Embedded Linux |
-| Electronics | Analog & Digital Electronics |
-| Engineering Tools | MATLAB, LTspice |
-| Development Tools | Git, GitHub |
+| Technical Module | Technologies |
+|:---|:---|
+| <img src="./arc-reactor.svg" width="13" alt="" /> &nbsp; Programming & HDL | Python, C, Verilog |
+| <img src="./arc-reactor.svg" width="13" alt="" /> &nbsp; Operating Systems | Linux, Embedded Linux |
+| <img src="./arc-reactor.svg" width="13" alt="" /> &nbsp; Electronics | Analog & Digital Electronics |
+| <img src="./arc-reactor.svg" width="13" alt="" /> &nbsp; Engineering Tools | MATLAB, LTspice |
+| <img src="./arc-reactor.svg" width="13" alt="" /> &nbsp; Development Tools | Git, GitHub |
+
+<img src="./circuit-divider.svg" width="100%" alt="" />
 
 ## Featured Projects
 
-### [Three-Band Analog Audio Equalizer](https://github.com/sahilrajkhurana/Three-Band-Analog-Audio-Equalizer)
+<!-- Engineering Project Grid -->
 
-Mathematical modelling, multiple-feedback active filter design, simulation and physical hardware implementation of a three-band analog audio equalizer.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Analog Electronics` `Circuit Design` `MATLAB` `LTspice`
+<a href="https://github.com/sahilrajkhurana/Three-Band-Analog-Audio-Equalizer">
+<img src="./project-01.svg" width="100%" alt="Three-Band Analog Audio Equalizer" />
+</a>
 
-### [Sensor Engineering Projects](https://github.com/sahilrajkhurana/Sensor-Engineering-Projects)
+Active filter design, mathematical modelling, simulation and hardware implementation.
 
-A collection of projects involving sensor interfacing, instrumentation, data acquisition and experimental analysis.
+`MATLAB` `LTspice` `Analog Electronics`
 
-`Sensor Engineering` `Instrumentation` `Hardware`
+</td>
+<td width="50%" valign="top">
 
-### [Beyond Burnout — Workplace Research](https://github.com/sahilrajkhurana/Beyond-Burnout-Workplace-Research)
+<a href="https://github.com/sahilrajkhurana/Sensor-Engineering-Projects">
+<img src="./project-02.svg" width="100%" alt="Sensor Engineering Projects" />
+</a>
 
-Collaborative academic research exploring workplace burnout, sustainable productivity and professional growth.
+Sensor interfacing, instrumentation, data acquisition and experimental analysis.
+
+`Sensors` `Instrumentation` `Hardware`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/sahilrajkhurana/Beyond-Burnout-Workplace-Research">
+<img src="./project-03.svg" width="100%" alt="Beyond Burnout — Workplace Research" />
+</a>
+
+Academic research on workplace burnout, wellbeing and sustainable productivity.
 
 `Academic Research` `Interdisciplinary Studies`
 
-### [Image Filter Project](https://github.com/sahilrajkhurana/image-filter-project)
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/sahilrajkhurana/image-filter-project">
+<img src="./project-04.svg" width="100%" alt="Image Filter Project" />
+</a>
 
 Exploration and implementation of image filtering techniques.
 
 `Image Processing`
+
+</td>
+</tr>
+</table>
+
+<img src="./circuit-divider.svg" width="100%" alt="" />
 
 ## Research & Interests
 
@@ -78,11 +113,15 @@ Exploration and implementation of image filtering techniques.
 
 <img src="./arc-reactor.svg" width="15" alt="" /> &nbsp; Emerging Technologies and Innovation
 
+<img src="./circuit-divider.svg" width="100%" alt="" />
+
 ## Beyond Engineering
 
 I enjoy creating educational content, exploring interdisciplinary research and learning about marketing.
 
 I aspire to pursue an MBA in the future to complement my technical background with a broader understanding of business and management.
+
+<img src="./circuit-divider.svg" width="100%" alt="" />
 
 ## Contact & Professional Opportunities
 
@@ -94,14 +133,10 @@ For résumé/CV requests or professional inquiries, feel free to reach out via e
 
 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sahilrajkhurana/)
 
----
+<!-- Animated Stark Laboratory Footer -->
 
 <div align="center">
 
-**Design. Experiment. Innovate.**
+<img src="./stark-footer.svg" width="100%" alt="Design. Experiment. Innovate." />
 
 </div>
-
-<!-- Footer -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D12,50:82D9EB,100:080D12&height=3&section=footer" width="100%" alt="" />

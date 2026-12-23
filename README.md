@@ -3,7 +3,7 @@
 
 <!-- Stark Engineering Laboratory Header -->
 
-<img src="./stark-header.svg" width="100%" alt="Sahil Raj | Electronic Systems | IIT Madras" />
+<img src="./stark-header-animated.svg" width="100%" alt="Sahil Raj | Electronic Systems | IIT Madras" />
 
 <!-- Animated Introduction -->
 

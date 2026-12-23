@@ -1,92 +1,83 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:1B365D&height=180&section=header&text=Sahil%20Raj&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Electronic%20Systems%20%7C%20IIT%20Madras&descSize=18&descAlignY=65" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050506,50:18181E,100:29143F&height=210&section=header&text=SAHIL%20RAJ&fontSize=60&fontColor=C6C3CE&fontAlignY=43&desc=Electronic%20Systems%20%7C%20IIT%20Madras&descSize=18&descAlignY=67&stroke=8045C2&strokeWidth=0.5&animation=fadeIn" width="100%" />
 
 **Engineering · Research · Innovation**
 
-*Exploring hardware. Building systems. Solving problems.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=2500&color=AE8AD7&center=true&vCenter=true&width=650&height=35&lines=Exploring+hardware.+Building+systems.;Design.+Experiment.+Innovate." alt="Introduction" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahilrajkhurana/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@sahilrajkhurana)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sahilrajkhurana)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181E?style=flat-square&logo=linkedin&logoColor=C6C3CE)](https://www.linkedin.com/in/sahilrajkhurana/)
+[![YouTube](https://img.shields.io/badge/YouTube-18181E?style=flat-square&logo=youtube&logoColor=C6C3CE)](https://www.youtube.com/@sahilrajkhurana)
+[![GitHub](https://img.shields.io/badge/GitHub-18181E?style=flat-square&logo=github&logoColor=C6C3CE)](https://github.com/sahilrajkhurana)
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050506,50:8045C2,100:050506&height=3" width="100%" />
 
 ## About Me
 
-I am an Electronic Systems undergraduate at the Indian Institute of Technology Madras, interested in hardware engineering, embedded systems and emerging technologies.
+I'm an Electronic Systems undergraduate at the Indian Institute of Technology Madras, interested in hardware engineering, embedded systems and applied research.
 
-I enjoy translating theoretical engineering concepts into practical implementations through circuit design, simulation, experimentation and research.
+I enjoy exploring how technology works and translating theoretical concepts into practical engineering solutions through design, simulation and experimentation.
 
-- Exploring Embedded Systems, VLSI and FPGA technologies.
-- Working on electronics and hardware-oriented academic projects.
-- Interested in research, innovation and technology management.
-- Creating educational content to make engineering concepts easier to understand.
+## Technical Background
 
----
-
-## Technical Interests
-
-![Embedded Systems](https://img.shields.io/badge/Embedded%20Systems-1B365D?style=flat-square)
-![VLSI](https://img.shields.io/badge/VLSI-1B365D?style=flat-square)
-![FPGA](https://img.shields.io/badge/FPGA-1B365D?style=flat-square)
-![Analog Electronics](https://img.shields.io/badge/Analog%20Electronics-1B365D?style=flat-square)
-![Digital Electronics](https://img.shields.io/badge/Digital%20Electronics-1B365D?style=flat-square)
-![Sensors](https://img.shields.io/badge/Sensor%20Engineering-1B365D?style=flat-square)
-
-### Engineering Tools
-
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square)
-![LTspice](https://img.shields.io/badge/LTspice-990000?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
----
+| Domain | Technologies |
+|---|---|
+| Programming & HDL | Python, C, Verilog |
+| Operating Systems | Linux, Embedded Linux |
+| Electronics | Analog & Digital Electronics |
+| Engineering Tools | MATLAB, LTspice |
+| Development Tools | Git, GitHub |
 
 ## Featured Projects
 
 ### [Three-Band Analog Audio Equalizer](https://github.com/sahilrajkhurana/Three-Band-Analog-Audio-Equalizer)
 
-Design, mathematical modelling, simulation and hardware implementation of a three-band analog audio equalizer using multiple-feedback active filters.
+Mathematical modelling, multiple-feedback active filter design, simulation and physical hardware implementation of a three-band analog audio equalizer.
 
-`Analog Electronics` `MATLAB` `LTspice` `Hardware`
+`Analog Electronics` `Circuit Design` `MATLAB` `LTspice`
 
 ### [Sensor Engineering Projects](https://github.com/sahilrajkhurana/Sensor-Engineering-Projects)
 
-A collection of sensor interfacing, circuit design, data acquisition and experimental analysis projects.
+A collection of projects involving sensor interfacing, instrumentation, data acquisition and experimental analysis.
 
-`Sensors` `Instrumentation` `Circuit Design`
+`Sensor Engineering` `Instrumentation` `Hardware`
 
 ### [Beyond Burnout — Workplace Research](https://github.com/sahilrajkhurana/Beyond-Burnout-Workplace-Research)
 
-Led a multidisciplinary academic research team exploring workplace burnout, sustainable productivity, resilience and professional growth.
+Collaborative academic research exploring workplace burnout, sustainable productivity and professional growth.
 
-`Research` `Leadership` `Project Management`
+`Academic Research` `Interdisciplinary Studies`
 
 ### [Image Filter Project](https://github.com/sahilrajkhurana/image-filter-project)
 
-An academic project exploring image filtering.
+Exploration and implementation of image filtering techniques.
 
 `Image Processing`
 
----
+## Research & Interests
+
+- Embedded Systems and Hardware Engineering
+- VLSI and FPGA Technologies
+- Analog and Digital Circuit Design
+- Hardware–Software Integration
+- Applied Research and Experimental Analysis
+- Emerging Technologies and Innovation
 
 ## Beyond Engineering
 
-- Educational content creation
-- Academic research and technical documentation
-- Team leadership and collaboration
-- Technology management and innovation
+I enjoy creating educational content, exploring interdisciplinary research and learning about marketing.
+
+I aspire to pursue an MBA in the future to complement my technical background with a broader understanding of business and management.
 
 ---
 
 <div align="center">
 
-**Always learning. Always building.**
-
-*Indian Institute of Technology Madras*
+Open to research opportunities and technical collaboration.
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050506,50:8045C2,100:050506&height=3&section=footer" width="100%" />
